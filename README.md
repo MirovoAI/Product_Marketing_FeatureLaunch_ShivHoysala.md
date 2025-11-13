@@ -145,19 +145,6 @@ Activation drips triggered by usage milestones nudged deeper feature adoption.
 
 ---
 
-## Visuals to Create (for Notion/Canva)
-1. Product Narrative Pyramid  
-2. India vs US ICP Comparison Grid  
-3. Launch Timeline (EAP → Launch → Adoption)  
-4. Persona → Messaging → Asset Map  
-5. Sales Enablement Toolkit Layout  
-6. Feature Adoption Funnel  
-7. Revenue Impact Snapshot (dashboard-style)  
-8. Feedback Loop Diagram  
-9. Launch Architecture (top-level workflow)
-
----
-
 ## Attribution  
 © 2025 Shiv Hoysala.  
 Case study anonymized for demonstration.  
